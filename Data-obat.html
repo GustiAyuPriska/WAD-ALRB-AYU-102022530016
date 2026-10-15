@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Obat - Katalog Farmasi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside>
+        <h2>Katalog Farmasi</h2>
+
+        <a href="data-obat.html">Data Obat</a>
+        <a href="kategori-obat.html">Kategori Obat</a>
+    </aside>
+
+    <main>
+
+        <h1>Data Obat</h1>
+        <p>Data obat pada katalog farmasi klinik</p>
+
+
+        <section>
+            <h2>Daftar Obat</h2>
+
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Kode Obat</th>
+                    <th>Nama Obat</th>
+                    <th>Kategori</th>
+                    <th>Sediaan</th>
+                    <th>Pabrikan</th>
+                    <th>Aksi</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>OB001</td>
+                    <td>Paracetamol</td>
+                    <td>Analgesik</td>
+                    <td>Tablet</td>
+                    <td>Kimia Farma</td>
+                    <td>
+                        <button>Edit</button>
+                        <button>Hapus</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>OB002</td>
+                    <td>Amoxicillin</td>
+                    <td>Antibiotik</td>
+                    <td>Sirup</td>
+                    <td>Sanbe</td>
+                    <td>
+                        <button>Edit</button>
+                        <button>Hapus</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>OB003</td>
+                    <td>Ibuprofen</td>
+                    <td>Analgesik</td>
+                    <td>Tablet</td>
+                    <td>Novapharin</td>
+                    <td>
+                        <button>Edit</button>
+                        <button>Hapus</button>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Tambah Obat</h2>
+
+            <label>Kode Obat</label>
+            <input type="text" placeholder="Contoh: OB004">
+
+            <label>Nama Obat</label>
+            <input type="text" placeholder="Masukkan nama obat">
+
+            <label>Kategori Obat</label>
+            <input type="text" placeholder="Masukkan kategori obat">
+
+            <label>Sediaan</label>
+            <select>
+                <option>Tablet</option>
+                <option>Sirup</option>
+            </select>
+
+            <label>Pabrikan</label>
+            <input type="text" placeholder="Masukkan nama pabrikan">
+
+            <button>Simpan</button>
+        </section>
+
+    </main>
+
+</body>
+</html>
